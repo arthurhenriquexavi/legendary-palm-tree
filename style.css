@@ -1,0 +1,166 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, #32c921, #047128);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #dcdcdc;
+}
+
+/* Seção Sobre */
+.sobre {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Galeria de Imagens */
+.galeria {
+  padding: 40px 20px;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+.galeria h2 {
+  margin-bottom: 20px;
+}
+
+.imagens {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.imagens img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.imagens img:hover {
+  transform: scale(1.05);
+}
+
+/* Rodapé */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.whatsapp-copy {
+  background-color: #04ec59; /* Verde WhatsApp */
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  color: white;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(150, 150, 150, 0.3); /* Luz cinza atrás */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.whatsapp-copy:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(100, 100, 100, 0.4); /* Luz cinza mais forte no hover */
+}
+
+
+.galeria {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.galeria h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.imagens {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px;
+  max-width: 640px;       
+  margin: 0 auto;    
+}
+
+.item {
+  text-align: center;
+}
+
+
+.item:hover {
+  box-shadow: 0 0 15px 5px rgba(99, 217, 99, 0.6); 
+  background-color: #f0fff0; 
+}
+
+.item p {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+button.lang-btn {
+   
+  display: inline-table;
+  font-size: 0.6rem;        
+  padding: 6px 12px;         
+  margin-right: 8px;         
+  border: 1.5px solid #35d608;  
+  border-radius: 5px;        
+  background-color: #fffafa17;  
+  color: #030303;               
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+button.lang-btn:hover {
+  background-color: #333;    
+  color: #fff;               
+}
